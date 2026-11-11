@@ -1,12 +1,9 @@
-<h1 align="center">Hi there 👋, I'm Amad</h1>
-<p align="center"> 
-  👨🏻‍💻 Software Engineer
-  <br>
-  🤝 I'd be happy to collaborate on any open-source project
-</p>
+# Hi, I'm Amad 👋
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/amadsalmon" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="amadsalmon" height="30" width="40" /></a>
-</p>
+Software engineer at Amazon, based in Madrid.
 
+Open source contributor to various projects, lately working on agentic AI orchestration: 30+ PRs on [KiroCrew](https://github.com/kirodotdev/KiroCrew).
+
+I also build my own tools to solve various problems like [code-collect](https://github.com/amadsalmon/code-collect) or [pdf-recto-verso](https://github.com/amadsalmon/PDF-Recto-Verso).
+
+Reach me on [LinkedIn](https://linkedin.com/in/amadsalmon) or at [amadsalmon.github.io](https://amadsalmon.github.io/).
